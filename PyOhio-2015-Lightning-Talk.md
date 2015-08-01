@@ -6,5 +6,6 @@
   - remove extension
   - root of API: site is stateless, Flask, Flask API, Pillow
 0. Show http://memegen.link
-0. Show source, memes are added by pull request
+0. Show source, all memes are defined by YAML files and added by pull requests
+0. If you use Slack, there are a couple bots listed at the bottom that you can deploy.
 0. So, check it out, send me a pull request, and let's open source memes.
